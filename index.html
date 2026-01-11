@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelana to Juwana Bahari | Wisata Juwana</title>
+    <meta name="description"
+        content="Temukan pesona wisata bahari, edukasi, dan budaya di Juwana. Dari Pulau Seperempat hingga Batik Bakaran.">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    Kelana<span>Juwana</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#beranda">Beranda</a>
+                    <a href="#destinasi">Destinasi</a>
+                    <a href="#kuliner">Kuliner</a>
+                    <a href="#akomodasi">Akomodasi</a>
+                    <a href="#fasilitas">Info Lain</a>
+                    <a href="#kontak">Kontak</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Menjelajah Pesona <br><span>Juwana Bahari</span></h1>
+                <p>Nikmati keindahan wisata pesisir, kekayaan budaya, dan pengalaman edukasi yang tak terlupakan di
+                    jantung maritim Pati.</p>
+                <div
+                    style="margin-top: 30px; background: rgba(0,0,0,0.6); padding: 20px; border-radius: 10px; border: 1px solid var(--color-accent); text-align: center;">
+                    <h3 style="color: var(--color-accent); margin-bottom: 20px;">Cari rekomendasimu bersama teman
+                        jelajah kami</h3>
+                    <button onclick="toggleChat()" class="cta-btn"
+                        style="padding: 12px 30px; background: var(--color-accent); color: var(--color-primary-dark); font-size: 1.1rem; display: inline-flex; align-items: center; gap: 10px; cursor: pointer;">
+                        <span style="font-size: 1.5rem;">🤖</span> Mulai Menjelajah Bersama Bang
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinasi Section -->
+    <section id="destinasi">
+        <div class="container">
+            <div class="section-title">
+                <h2>Destinasi Unggulan</h2>
+                <p>Pilihan wisata terbaik dengan nuansa bahari, edukasi, dan budaya.</p>
+            </div>
+
+            <!-- Kategori: Wisata Bahari -->
+            <div class="category-block">
+                <h3 class="category-title">Wisata Bahari</h3>
+                <div class="grid">
+                    <div class="card">
+                        <div class="card-image"><img src="pulau%20sprapat/Desain%20tanpa%20judul%20(17).png"
+                                alt="Pulau Seperempat"
+                                style="width:100%;height:100%;object-fit:cover; background:#1e3c72;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjMWEyNTMyIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPlB1bGF1IFNlcGVyZW1wYXQ8L3RleHQ+PC9zdmc+';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Pulau Seperempat</h3>
+                            <p>Pulau eksotis di tengah muara dengan pemandangan sunset yang memukau.</p>
+                            <a href="https://maps.app.goo.gl/search/Pulau+Seperempat+Juwana" target="_blank"
+                                class="card-btn">📍 Lihat di Maps</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-image"><img src="pelabuhan/Desain%20tanpa%20judul%20(17).png"
+                                alt="Pelabuhan Juwana"
+                                style="width:100%;height:100%;object-fit:cover; background:#1e3c72;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjMWEyNTMyIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPlBlbGFidWhhbiBKdXdhbmE8L3RleHQ+PC9zdmc+';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Pelabuhan Juwana</h3>
+                            <p>Pusat aktivitas maritim dengan deretan kapal nelayan yang ikonik.</p>
+                            <a href="https://maps.app.goo.gl/search/Pelabuhan+Juwana" target="_blank"
+                                class="card-btn">📍 Lihat di Maps</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-image"><img src="sungai/Desain%20tanpa%20judul%20(17).png"
+                                alt="Sungai Silugonggo"
+                                style="width:100%;height:100%;object-fit:cover; background:#1e3c72;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjMWEyNTMyIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPlN1bmdhaSBTaWx1Z29uZ2dvPC90ZXh0Pjwvc3ZnPg==';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Susur Sungai Silugonggo</h3>
+                            <p>Wisata susur sungai menikmati pemandangan hiruk pikuk kehidupan sungai.</p>
+                            <a href="https://maps.app.goo.gl/search/Sungai+Silugonggo+Juwana" target="_blank"
+                                class="card-btn">📍 Lihat di Maps</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kategori: Wisata Edukasi -->
+            <div class="category-block" style="margin-top: 50px;">
+                <h3 class="category-title">Wisata Edukasi</h3>
+                <div class="grid">
+                    <div class="card">
+                        <div class="card-image"><img src="batik/Desain%20tanpa%20judul%20(17).png"
+                                alt="Sentra Batik Bakaran"
+                                style="width:100%;height:100%;object-fit:cover; background:#f39c12;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjN2Y1MTAwIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYmFudC1iYXNlbGluZT0ibWlkZGxlIiB0ZXh0LWFuY2hvcnM9Im1pZGRsZSIgZmlsbD0iI2ZmZiI+QmF0aWsgQmFrYXJhbjwvdGV4dD48L3N2Zz4=';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Sentra Batik Bakaran</h3>
+                            <p>Edukasi membatik motif klasik khas pesisir.</p>
+                            <a href="https://maps.app.goo.gl/search/Desa+Wisata+Batik+Bakaran" target="_blank"
+                                class="card-btn">📍 Lihat di Maps</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-image"><img
+                                src="gambar%20bandeng/geliat-usaha-pengolahan-bandeng-presto-juwana-ux-fea.jpg"
+                                alt="Bandeng Juwana"
+                                style="width:100%;height:100%;object-fit:cover; background:#e67e22;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjN2Y1MTAwIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYmFudC1iYXNlbGluZT0ibWlkZGxlIiB0ZXh0LWFuY2hvcnM9Im1pZGRsZSIgZmlsbD0iI2ZmZiI+QmFuZGVuZyBQcmVzdG88L3RleHQ+PC9zdmc+';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Bandeng Presto Juwana</h3>
+                            <p>Melihat prosses pengolahan oleh-oleh legendaris.</p>
+                            <a href="https://maps.app.goo.gl/search/Bandeng+Juwana" target="_blank" class="card-btn">📍
+                                Lihat di Maps</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kategori: Wisata Budaya -->
+            <div class="category-block" style="margin-top: 50px;">
+                <h3 class="category-title">Wisata Budaya</h3>
+                <div class="grid">
+                    <div class="card">
+                        <div class="card-image"><img src="museum/Desain%20tanpa%20judul%20(17).png" alt="Museum Batik"
+                                style="width:100%;height:100%;object-fit:cover; background:#8e44ad;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjN2Y1MTAwIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYmFudC1iYXNlbGluZT0ibWlkZGxlIiB0ZXh0LWFuY2hvcnM9Im1pZGRsZSIgZmlsbD0iI2ZmZiI+TXVzZXVtIEJhdGlrPC90ZXh0Pjwvc3ZnPj';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Museum Batik Sudewi</h3>
+                            <p>Wisata sejarah perkembangan batik di Juwana.</p>
+                            <a href="https://maps.app.goo.gl/search/Museum+Batik+Juwana" target="_blank"
+                                class="card-btn">📍 Lihat di Maps</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kuliner & Oleh-Oleh -->
+    <section id="kuliner" style="background: rgba(0,0,0,0.2);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Kuliner & Oleh-Oleh</h2>
+                <p>Surga makanan laut dan jajanan khas.</p>
+            </div>
+
+            <div class="info-tips">
+                <strong>💡 Tips Kuliner:</strong> Untuk pengalaman seafood terbaik, datanglah sore hari ke area
+                alun-alun atau restoran pinggir sungai. Untuk oleh-oleh bandeng, pastikan membeli yang masih hangat/baru
+                matang jika ingin dibawa perjalanan jauh.
+            </div>
+
+            <!-- Kategori: Makanan Utama -->
+            <div class="category-block">
+                <h3 class="category-title">🍲 Makanan Utama</h3>
+                <div class="grid">
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="makanan/5.png" alt="Warung Bu Marni"
+                                style="width:100%;height:100%;object-fit:cover; background:#d35400;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZDM1NDAwIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPldhcnVuZyBCdSBNYXJuaTwvdGV4dD48L3N2Zz4=';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Warung Bu Marni</h3>
+                            <p>Masakan rumahan dengan cita rasa otentik Juwana.</p>
+                            <a href="https://maps.google.com/?q=Warung+Makan+Sederhana+Bu+Marni" target="_blank"
+                                class="card-btn">📍 Lihat di Maps</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="makanan/6.png" alt="Kampoeng Air"
+                                style="width:100%;height:100%;object-fit:cover; background:#2980b9;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjMjk4MGI5Ii8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPkthbXBvZW5nIEFpcjwvdGV4dD48L3N2Zz4=';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Kampoeng Air Resto</h3>
+                            <p>Restoran keluarga dengan suasana asri dan menu lengkap.</p>
+                            <a href="https://maps.google.com/?q=Kampoeng+Air+Resto+Juwana" target="_blank"
+                                class="card-btn">📍 Lihat di Maps</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="makanan/7.png" alt="Warung Sedap Segar"
+                                style="width:100%;height:100%;object-fit:cover; background:#c0392b;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjYzAzOTJiIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPlNlZGFwIFNlZ2FyPC90ZXh0Pjwvc3ZnPg==';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Warung Sedap Segar</h3>
+                            <p>Hidangan segar yang menggugah selera.</p>
+                            <a href="https://maps.google.com/?q=Warung+Makan+Sedap+Segar+Juwana" target="_blank"
+                                class="card-btn">📍 Lihat di Maps</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="makanan/8.png" alt="RM Enggal"
+                                style="width:100%;height:100%;object-fit:cover; background:#e67e22;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZTY3ZTIyIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPlJNIEVuZ2dhbDwvdGV4dD48L3N2Zz4=';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Rumah Makan Enggal</h3>
+                            <p>Tempat makan nyaman dengan berbagai pilihan lauk.</p>
+                            <a href="https://maps.google.com/?q=Rumah+Makan+Enggal+Juwana" target="_blank"
+                                class="card-btn">📍 Lihat di Maps</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="makanan/9.png" alt="Resto Rindang 84"
+                                style="width:100%;height:100%;object-fit:cover; background:#16a085;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjMTZhMDg1Ii8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaGCHb3I9Im1pZGRsZSIgZmlsbD0iI2ZmZiI+UmluZGFuZyA4NDwvdGV4dD48L3N2Zz4=';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Resto Rindang 84</h3>
+                            <p>Spesialis bandeng dan masakan khas Juwana.</p>
+                            <a href="https://maps.google.com/?q=Restoran+Bandeng+Rindang+84+Silugonggo" target="_blank"
+                                class="card-btn">📍 Lihat di Maps</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="makanan/10.png" alt="Nasi Gandul Bu Mien"
+                                style="width:100%;height:100%;object-fit:cover; background:#8e44ad;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjOGU0NGFkIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPk5hc2kgR2FuZHVsPC90ZXh0Pjwvc3ZnPg==';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Nasi Gandul Bu Mien</h3>
+                            <p>Kuliner legendaris khas Pati yang wajib dicoba.</p>
+                            <a href="https://maps.google.com/?q=Nasi+Gandul+Bu+Mien+Juwana" target="_blank"
+                                class="card-btn">📍 Lihat di Maps</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="makanan/11.png" alt="Nasi Gandul Pak Moefidz"
+                                style="width:100%;height:100%;object-fit:cover; background:#9b59b6;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjOWI1OWI2Ii8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPlPakIE1vZWZpZHo8L3RleHQ+PC9zdmc+';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Nasi Gandul Pak Moefidz</h3>
+                            <p>Salah satu spot Nasi Gandul favorit warga lokal.</p>
+                            <a href="https://maps.google.com/?q=Warung+Nasi+Gandul+Pak+Moefidz" target="_blank"
+                                class="card-btn">📍 Lihat di Maps</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="makanan/12.png" alt="Sego Pedes Darkini"
+                                style="width:100%;height:100%;object-fit:cover; background:#c0392b;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjYzAzOTJiIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPlNlZ28gUGVkZXM8L3RleHQ+PC9zdmc+';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Sego Pedes Darkini</h3>
+                            <p>Bagi pecinta kuliner pedas malam hari.</p>
+                            <a href="https://maps.google.com/?q=Sego+Pedes+Darkini+Juwana" target="_blank"
+                                class="card-btn">📍 Lihat di Maps</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="makanan/13.png" alt="Omah Kedai"
+                                style="width:100%;height:100%;object-fit:cover; background:#2c3e50;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjMmMzZTUwIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPk9tYWggS2VkYWk8L3RleHQ+PC9zdmc+';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Omah Kedai</h3>
+                            <p>Tongkrongan asik dengan menu variatif.</p>
+                            <a href="https://maps.google.com/?q=Omah+Kedai+Juwana" target="_blank" class="card-btn">📍
+                                Lihat di Maps</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="makanan/14.png" alt="Rumah Kuliner"
+                                style="width:100%;height:100%;object-fit:cover; background:#27ae60;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjMjdhZTYwIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPlJ1bWFoIEt1bGluZXI8L3RleHQ+PC9zdmc+';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Rumah Kuliner</h3>
+                            <p> Pusat jajanan dan makan besar keluarga.</p>
+                            <a href="https://maps.google.com/?q=Rumah+Kuliner+Juwana" target="_blank"
+                                class="card-btn">📍 Lihat di Maps</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Button to show more if needed, or just keep top picks -->
+            </div>
+
+            <!-- Kategori: Jajanan -->
+            <div class="category-block" style="margin-top: 50px;">
+                <h3 class="category-title">🍡 Jajanan & Cemilan</h3>
+                <div class="grid">
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="jajanan/1.png" alt="Just Jajanan"
+                                style="width:100%;height:100%;object-fit:cover; background:#f1c40f;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZjFjNDBmIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMzMzMiPkp1c3QgSmFqYW5hbjwvdGV4dD48L3N2Zz4=';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Just Jajanan</h3>
+                            <p>Aneka snack modern dan tradisional.</p>
+                            <a href="https://maps.google.com/?q=Just+Jajanan+Juwana" target="_blank" class="card-btn">📍
+                                Lihat di Maps</a>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="jajanan/3.png" alt="Selok Jaya"
+                                style="width:100%;height:100%;object-fit:cover; background:#d35400;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZDM1NDAwIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPlNlbG9rIEpheWE8L3RleHQ+PC9zdmc+';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Selok Jaya (Trasi & Krupuk)</h3>
+                            <p>Pusat produksi trasi dan krupuk khas.</p>
+                            <a href="https://maps.google.com/?q=Selok+Jaya+Trasi+Krupuk+Juwana" target="_blank"
+                                class="card-btn">📍 Lihat di Maps</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="jajanan/2.png" alt="Angkringan Pusat"
+                                style="width:100%;height:100%;object-fit:cover; background:#e74c3c;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZTc0YzNjIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPkFuZ2tyaW5nYW48L3RleHQ+PC9zdmc+';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Angkringan Pusat</h3>
+                            <p>Tempat nongkrong asik dengan menu murah meriah.</p>
+                            <a href="https://maps.google.com/?q=Angkringan+Pusat+Juwana" target="_blank"
+                                class="card-btn">📍 Lihat di Maps</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kategori: Oleh-Oleh -->
+            <div class="category-block" style="margin-top: 50px;">
+                <h3 class="category-title">🎁 Pusat Oleh-Oleh</h3>
+                <div class="grid">
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="oleholeh/15.png" alt="Toko Aneka"
+                                style="width:100%;height:100%;object-fit:cover; background:#16a085;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjMTZhMDg1Ii8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPlRva28gQW5la2E8L3RleHQ+PC9zdmc+';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Toko Aneka Oleh-Oleh</h3>
+                            <p>Pusat belanja berbagai macam buah tangan.</p>
+                            <a href="https://maps.google.com/?q=Toko+Aneka+Oleh+Oleh+Khas+Juwana" target="_blank"
+                                class="card-btn">📍 Lihat di Maps</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="oleholeh/16.png" alt="Bandeng Bu Sufaati"
+                                style="width:100%;height:100%;object-fit:cover; background:#27ae60;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjMjdhZTYwIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPkJhbmRlbmcgQnUgU3VmYWF0aTwvdGV4dD48L3N2Zz4=';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Bandeng Presto Bu Sufa'ati</h3>
+                            <p>Oleh-oleh wajib khas Juwana yang sudah terkenal.</p>
+                            <a href="https://maps.google.com/?q=Bandeng+Presto+Bu+Sufaati" target="_blank"
+                                class="card-btn">📍 Lihat di Maps</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="oleholeh/17.png" alt="Ben Amanah"
+                                style="width:100%;height:100%;object-fit:cover; background:#2c3e50;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjMmMzZTUwIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPkJlbiBBbWFuYWg8L3RleHQ+PC9zdmc+';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Ben Amanah Food</h3>
+                            <p>Olahan ikan dan seafood segar berkualitas.</p>
+                            <a href="https://maps.google.com/?q=Ben+Amanah+Food+Juwana" target="_blank"
+                                class="card-btn">📍 Lihat di Maps</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="oleholeh/18.png" alt="Pusat Olahan Bandeng"
+                                style="width:100%;height:100%;object-fit:cover; background:#2980b9;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy5wMy5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjMjk4MGI5Ii8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPlB1c2F0IE9sYWhhbjwvdGV4dD48L3N2Zz4=';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Pusat Olahan Bandeng & Seafood</h3>
+                            <p>Sentra oleh-oleh dengan beragam pilihan olahan laut.</p>
+                            <a href="https://maps.google.com/?q=Pusat+oleh+oleh+olahan+Bandeng+dan+Seafood+khas+Juwana"
+                                target="_blank" class="card-btn">📍 Lihat di Maps</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="oleholeh/19.png" alt="Omah Bandeng Berkah"
+                                style="width:100%;height:100%;object-fit:cover; background:#8e44ad;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjOGU0NGFkIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPk9tYWggQmFuZGVuZzwvdGV4dD48L3N2Zz4=';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Omah Bandeng Berkah Raci</h3>
+                            <p>Spesialis bandeng tanpa duri yang gurih.</p>
+                            <a href="https://maps.google.com/?q=Omah+Bandeng+Berkah+Raci" target="_blank"
+                                class="card-btn">📍 Lihat di Maps</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Akomodasi & Transport -->
+    <section id="akomodasi">
+        <div class="container">
+            <div class="section-title">
+                <h2>Akomodasi & Transportasi</h2>
+                <p>Istirahat nyaman dan perjalanan lancar.</p>
+            </div>
+
+            <div class="info-tips">
+                <strong>💡 Tips Menginap:</strong> Pilih penginapan yang dekat dengan alun-alun jika Anda ingin akses
+                mudah ke kuliner malam hari. Pastikan memesan jauh hari saat musim liburan atau Sedekah Laut.
+            </div>
+
+            <!-- Kategori: Hotel -->
+            <div class="category-block">
+                <h3 class="category-title">🏨 Hotel & Penginapan</h3>
+                <div class="grid">
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="hotel/23.png" alt="Graha Dewata"
+                                style="width:100%;height:100%;object-fit:cover; background:#2c3e50;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjMmMzZTUwIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPkdyYWhhIERld2F0YTwvdGV4dD48L3N2Zz4=';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Graha Dewata Hotel</h3>
+                            <p>Hotel nyaman dengan fasilitas lengkap di pusat kota.</p>
+                            <a href="https://maps.google.com/?q=Graha+Dewata+Hotel+Juwana" target="_blank"
+                                class="card-btn">📍 Lihat di Maps</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="hotel/24.png" alt="Hotel Hang Tuah"
+                                style="width:100%;height:100%;object-fit:cover; background:#34495e;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjMzQ0OTVlIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPkhvdGVsIEhhbmcgVHVhaDwvdGV4dD48L3N2Zz4=';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Hotel Hang Tuah</h3>
+                            <p>Pilihan strategis untuk pebisnis dan wisatawan.</p>
+                            <a href="https://maps.google.com/?q=Hotel+Hang+Tuah+Juwana" target="_blank"
+                                class="card-btn">📍 Lihat di Maps</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="hotel/25.png" alt="Mawar Kost"
+                                style="width:100%;height:100%;object-fit:cover; background:#95a5a6;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjOTVhNWE2Ii8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPk1hd2FyIEtvc3Q8L3N2Zz4=';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Mawar Kost Juwana</h3>
+                            <p>Kost eksklusif harian dan bulanan yang bersih.</p>
+                            <a href="https://maps.google.com/?q=Mawar+Kost+Juwana" target="_blank" class="card-btn">📍
+                                Lihat di Maps</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="hotel/26.png" alt="Graha Trimulyo"
+                                style="width:100%;height:100%;object-fit:cover; background:#7f8c8d;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjN2Y4YzhkIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPkdyYWhhIFRyaW11bHlvPC90ZXh0Pjwvc3ZnPg==';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Graha Trimulyo</h3>
+                            <p>Penginapan tenang dengan harga terjangkau.</p>
+                            <a href="https://maps.google.com/?q=Graha+Trimulyo+Hotel+Juwana" target="_blank"
+                                class="card-btn">📍 Lihat di Maps</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Kategori: Transport -->
+            <div class="category-block" style="margin-top: 50px;">
+                <h3 class="category-title">🚗 Sewa Kendaraan</h3>
+                <div class="grid">
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="mobil/27.png" alt="Omega Rental"
+                                style="width:100%;height:100%;object-fit:cover; background:#c0392b;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjYzAzOTJiIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPk9tZWdhIFJlbnRhbDwvdGV4dD48L3N2Zz4=';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Omega Rental Mobil</h3>
+                            <p>Sewa mobil lepas kunci atau dengan sopir.</p>
+                            <a href="https://maps.google.com/?q=Omega+Rental+Mobil+Juwana" target="_blank"
+                                class="card-btn">📍 Lihat di Maps</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="mobil/28.png" alt="Rental Juwana"
+                                style="width:100%;height:100%;object-fit:cover; background:#d35400;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZDM1NDAwIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPlJlbnRhbCBKdXdhbmE8L3N2Zz4=';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Rental Mobil Juwana</h3>
+                            <p>Solusi transportasi untuk perjalanan wisata ceria Anda.</p>
+                            <a href="https://maps.google.com/?q=RENTAL+MOBIL+JUWANA" target="_blank" class="card-btn">📍
+                                Lihat di Maps</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="mobil/29.png" alt="Carter Mobil"
+                                style="width:100%;height:100%;object-fit:cover; background:#2980b9;"
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjMjk4MGI5Ii8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPkNhcnRlciBNb2JpbDwvdGV4dD48L3N2Zz4=';">
+                        </div>
+                        <div class="card-content">
+                            <h3>Carter & Rental Mobil Terdekat</h3>
+                            <p>Layanan sewa mobil cepat dan terdekat dari lokasi Anda.</p>
+                            <a href="https://maps.google.com/?q=Carter+dan+Rental+Mobil+Juwana+Terdekat" target="_blank"
+                                class="card-btn">📍 Lihat di Maps</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak Section -->
+    <section id="kontak">
+        <div class="container">
+            <div class="section-title">
+                <h2>Hubungi Kami</h2>
+                <p>Punya pertanyaan atau saran? Kami siap mendengar Anda.</p>
+            </div>
+
+            <div class="form-container">
+                <form id="feedbackForm">
+                    <div class="form-group">
+                        <label for="name">Nama Lengkap</label>
+                        <input type="text" id="name" placeholder="Nama Anda..." required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="email@contoh.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="category">Kategori Pesan</label>
+                        <select id="category">
+                            <option value="saran">Saran & Masukan</option>
+                            <option value="tanya">Pertanyaan Umum</option>
+                            <option value="kerjasama">Kerjasama</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Pesan</label>
+                        <textarea id="message" rows="5" placeholder="Tuliskan pesan Anda di sini..."></textarea>
+                    </div>
+                    <button type="submit">Kirim Pesan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Kelana<span>Juwana</span></h3>
+                    <p>Mempromosikan keindahan Juwana ke mata dunia. Mari lestarikan budaya dan alam kita.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Jelajahi</h4>
+                    <ul>
+                        <li><a href="#destinasi">Destinasi Wisata</a></li>
+                        <li><a href="#fasilitas">Kuliner</a></li>
+                        <li><a href="#fasilitas">Event</a></li>
+                        <li><a href="#kontak">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Kontak</h4>
+                    <ul>
+                        <li><a href="#">info@kelanajuwana.com</a></li>
+                        <li><a href="#">+62 812 3456 7890</a></li>
+                        <li><a href="#">Jl. Silugonggo No. 1, Juwana</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Kelana to Juwana Bahari. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- AI Travel Companion Widget -->
+    <div class="ai-fab" onclick="toggleChat()">
+        <span style="font-size: 24px;">🤖</span>
+    </div>
+
+    <div class="chat-widget" id="chatWidget">
+        <div class="chat-header">
+            <div style="display: flex; align-items: center; gap: 10px;">
+                <span>🤖</span>
+                <span>Teman Menjelajah AI</span>
+            </div>
+            <button onclick="toggleChat()"
+                style="background:none; border:none; color:white; cursor:pointer; font-size: 1.2rem;">✖</button>
+        </div>
+        <div class="chat-body" id="chatBody">
+            <div class="message bot-message">
+                Halo! Saya asisten virtual Juwana. Tanyakan saya tentang cuaca, rekomendasi kuliner, wisata, atau
+                transportasi! 🌤️🍽️🚗
+            </div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="chatInput" placeholder="Ketik pertanyaan Anda..." onkeypress="handleKeyPress(event)">
+            <button onclick="sendMessage()">➤</button>
+        </div>
+    </div>
+
+</body>
+
+</html>
